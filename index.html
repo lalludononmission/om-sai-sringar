@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OM SAI SRINGAR | Cosmetics, Jewellery &amp; Bridal Accessories</title>
+  <meta
+    name="description"
+    content="OM SAI SRINGAR — Retailer &amp; Wholesaler of cosmetics, makeup, jewellery, bridal accessories, and personal care essentials in Danapur Bazar, Danapur and Petia Bazar, Danapur Cantt, Patna, Bihar, India."
+  />
+
+  <!-- Text-Based SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%239E1B24'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF7F2' font-family='Georgia,serif' font-size='24' font-weight='bold'%3EOSS%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Cormorant Garamond (Serif) & Poppins (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       STICKY TOP HEADER & HORIZONTAL CATEGORY RIBBON
+       ========================================================= -->
+  <div class="sticky-chrome">
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <!-- Mobile / Tablet Hamburger Button -->
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggleBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Text-Based Brand Wordmark -->
+        <a href="#home" class="brand-wordmark" aria-label="OM SAI SRINGAR Home">
+          <span class="brand-title">OM SAI SRINGAR</span>
+          <span class="brand-subtitle">RETAILER &amp; WHOLESALER</span>
+        </a>
+
+        <!-- Desktop Primary Navigation -->
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#catalogue" class="nav-link" data-nav-category="Cosmetics & Makeup">Cosmetics</a>
+          <a href="#catalogue" class="nav-link" data-nav-category="Jewellery">Jewellery</a>
+          <a href="#catalogue" class="nav-link" data-nav-category="Bridal Accessories">Bridal Accessories</a>
+          <a href="#catalogue" class="nav-link" data-nav-category="Personal Care">Personal Care</a>
+          <a href="#location" class="nav-link">Our Stores</a>
+        </nav>
+
+        <!-- Header Right Actions -->
+        <div class="header-actions">
+          <!-- Inline Search (Visible on Tablet & Desktop) -->
+          <div class="header-search-wrap">
+            <svg class="search-icon-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="headerSearchInput"
+              class="header-search-input"
+              placeholder="Search cosmetics, brands..."
+              aria-label="Search products by name or brand"
+            />
+          </div>
+
+          <!-- Mobile Search Toggle Button -->
+          <button
+            type="button"
+            class="icon-btn mobile-search-toggle"
+            id="mobileSearchToggleBtn"
+            aria-label="Toggle product search"
+            aria-expanded="false"
+            aria-controls="mobileSearchBar"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+
+          <!-- Prominent WhatsApp Inquiry Button (Tablet/Desktop) -->
+          <button
+            type="button"
+            class="header-whatsapp-btn"
+            id="headerWhatsAppBtn"
+            aria-label="Send WhatsApp inquiry to OM SAI SRINGAR"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span class="wa-label-desktop">WhatsApp</span>
+          </button>
+
+          <!-- Shopping Cart Button with Live Item Count -->
+          <button
+            type="button"
+            class="cart-trigger-btn"
+            id="openCartBtn"
+            aria-label="Open shopping cart"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="cart-badge" id="headerCartCount" aria-live="polite">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Mobile Search Bar -->
+      <div class="mobile-search-bar" id="mobileSearchBar" hidden>
+        <div class="container mobile-search-inner">
+          <input
+            type="search"
+            id="mobileSearchInput"
+            class="mobile-search-input"
+            placeholder="Search lipstick, Lakmé, bangles, chura..."
+            aria-label="Search products"
+          />
+          <button type="button" class="icon-btn" id="closeMobileSearchBtn" aria-label="Close search bar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile / Tablet Navigation Drawer -->
+      <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-nav-content">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#catalogue" class="mobile-nav-link" data-nav-category="Cosmetics & Makeup">Cosmetics &amp; Makeup</a>
+          <a href="#catalogue" class="mobile-nav-link" data-nav-category="Jewellery">Jewellery</a>
+          <a href="#catalogue" class="mobile-nav-link" data-nav-category="Bridal Accessories">Bridal Accessories</a>
+          <a href="#catalogue" class="mobile-nav-link" data-nav-category="Personal Care">Personal Care</a>
+          <a href="#bridal" class="mobile-nav-link">Bridal Collection</a>
+          <a href="#about" class="mobile-nav-link">About Us</a>
+          <a href="#location" class="mobile-nav-link">Our Stores &amp; Contact</a>
+          <button type="button" class="btn btn-whatsapp mobile-nav-wa" id="mobileMenuWhatsAppBtn">
+            WhatsApp Inquiry
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Slim Horizontally Scrollable Category Ribbon -->
+    <nav class="category-ribbon" aria-label="Product Category Filter">
+      <div class="category-ribbon-track" id="categoryRibbon" role="tablist">
+        <button type="button" class="ribbon-pill is-active" data-category="All Products" role="tab" aria-selected="true">
+          All Products
+        </button>
+        <button type="button" class="ribbon-pill" data-category="Cosmetics & Makeup" role="tab" aria-selected="false">
+          Cosmetics &amp; Makeup
+        </button>
+        <button type="button" class="ribbon-pill" data-category="Jewellery" role="tab" aria-selected="false">
+          Jewellery
+        </button>
+        <button type="button" class="ribbon-pill" data-category="Bridal Accessories" role="tab" aria-selected="false">
+          Bridal Accessories
+        </button>
+        <button type="button" class="ribbon-pill" data-category="Personal Care" role="tab" aria-selected="false">
+          Personal Care
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main>
+    <!-- B. HOMEPAGE HERO -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">OM SAI SRINGAR · RETAILER &amp; WHOLESALER</p>
+          <h1 class="hero-heading">Everyday Cosmetics, Bridal Jewellery &amp; Personal Care</h1>
+          <p class="hero-description">
+            Browse cosmetics and makeup products, jewellery, bridal accessories, and personal care essentials. Add items to your cart and send a draft order request or product inquiry directly on WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalogue" class="btn btn-primary">Shop Now</a>
+            <a href="#collections" class="btn btn-outline">Explore Collections</a>
+          </div>
+          <p class="hero-policy-note">
+            No online payment gateway · Product availability and final pricing are confirmed on WhatsApp
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=80"
+            alt="Organised cosmetics and makeup display"
+            class="hero-img"
+            onerror="handleImageError(this, 'Cosmetics & Makeup Collection')"
+          />
+          <span class="stock-image-caption">Representative stock image</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. CATEGORY BROWSING -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Shop By Category</p>
+          <h2 class="section-title">Explore Our Collections</h2>
+          <p class="section-subtitle">
+            Cosmetics and makeup lead our catalogue, alongside jewellery, bridal accessories, and everyday personal care essentials.
+          </p>
+        </div>
+
+        <div class="category-cards-grid">
+          <!-- Cosmetics & Makeup -->
+          <article class="category-card">
+            <div class="category-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=80"
+                alt="Lipsticks and everyday cosmetics products"
+                loading="lazy"
+                onerror="handleImageError(this, 'Cosmetics & Makeup')"
+              />
+            </div>
+            <div class="category-card-body">
+              <h3>Cosmetics &amp; Makeup</h3>
+              <p>Lipstick, foundation, kajal, mascara, eyeliner, eyeshadow, blush, highlighter &amp; brushes.</p>
+              <button type="button" class="category-explore-btn" data-explore-category="Cosmetics & Makeup">
+                Explore &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Jewellery -->
+          <article class="category-card">
+            <div class="category-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80"
+                alt="Necklaces, necklace sets and bangles"
+                loading="lazy"
+                onerror="handleImageError(this, 'Jewellery')"
+              />
+            </div>
+            <div class="category-card-body">
+              <h3>Jewellery</h3>
+              <p>Imitation jewellery, one-gram gold jewellery, gold jewellery, necklaces, sets &amp; bangles.</p>
+              <button type="button" class="category-explore-btn" data-explore-category="Jewellery">
+                Explore &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Bridal Accessories -->
+          <article class="category-card">
+            <div class="category-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80"
+                alt="Bridal bangles, churas and traditional wedding accessories"
+                loading="lazy"
+                onerror="handleImageError(this, 'Bridal Accessories')"
+              />
+            </div>
+            <div class="category-card-body">
+              <h3>Bridal Accessories</h3>
+              <p>Bridal churas, maangtika, kamarband &amp; wedding accessories.</p>
+              <button type="button" class="category-explore-btn" data-explore-category="Bridal Accessories">
+                Explore &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Personal Care -->
+          <article class="category-card">
+            <div class="category-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80"
+                alt="Perfumes, body lotions and personal care essentials"
+                loading="lazy"
+                onerror="handleImageError(this, 'Personal Care')"
+              />
+            </div>
+            <div class="category-card-body">
+              <h3>Personal Care</h3>
+              <p>Perfumes, soap, toothpaste, toothbrush, powder, lotion, body wash, wax &amp; V-wash.</p>
+              <button type="button" class="category-explore-btn" data-explore-category="Personal Care">
+                Explore &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. PRODUCT CATALOGUE -->
+    <section class="section catalogue-section" id="catalogue">
+      <div class="container">
+        <div class="section-header catalogue-header">
+          <div>
+            <p class="eyebrow">Catalogue</p>
+            <h2 class="section-title" id="catalogueHeading">All Products</h2>
+          </div>
+          <p class="demo-data-badge">
+            Demonstration Catalogue Data · Representative stock photography · Exact product details, prices &amp; availability will be confirmed by the shop on WhatsApp
+          </p>
+        </div>
+
+        <!-- Catalogue Controls: Search + Brand Filter -->
+        <div class="catalogue-controls">
+          <div class="catalogue-search-box">
+            <svg class="search-icon-inline" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="catalogueSearchInput"
+              class="catalogue-search-input"
+              placeholder="Search by product name or brand (e.g., Lakmé, Kajal, Chura)..."
+              aria-label="Filter catalogue by product name or brand"
+            />
+            <button type="button" class="clear-search-btn" id="clearSearchBtn" hidden>Clear</button>
+          </div>
+
+          <!-- Brand Filter Pills (Shown for All Products & Cosmetics & Makeup) -->
+          <div class="brand-filter-wrap" id="brandFilterWrap">
+            <span class="brand-filter-label">Cosmetics Brands:</span>
+            <div class="brand-pills-track" id="brandFilterTrack">
+              <button type="button" class="brand-pill is-active" data-brand="All Brands">All Brands</button>
+              <button type="button" class="brand-pill" data-brand="Lakmé">Lakmé</button>
+              <button type="button" class="brand-pill" data-brand="Maybelline">Maybelline</button>
+              <button type="button" class="brand-pill" data-brand="Swiss Beauty">Swiss Beauty</button>
+              <button type="button" class="brand-pill" data-brand="RENÉ">RENÉ</button>
+              <button type="button" class="brand-pill" data-brand="Hilary Rhoda">Hilary Rhoda</button>
+              <button type="button" class="brand-pill" data-brand="Huda Beauty">Huda Beauty</button>
+            </div>
+          </div>
+
+          <div class="catalogue-status-bar">
+            <p id="resultsSummary" class="results-summary" aria-live="polite"></p>
+            <button type="button" class="reset-filters-link" id="resetFiltersBtn" hidden>Reset all filters</button>
+          </div>
+        </div>
+
+        <!-- Product Cards Grid (2-col mobile, 3-col tablet, 4-col desktop) -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <!-- Empty Search State -->
+        <div class="empty-state" id="emptyCatalogueState" hidden>
+          <h3>No matching sample products found</h3>
+          <p>
+            Looking for a specific shade or product not listed in this sample catalogue? Send us an inquiry on WhatsApp or reset your filters.
+          </p>
+          <div class="empty-state-actions">
+            <button type="button" class="btn btn-outline" id="emptyResetBtn">Show All Products</button>
+            <button type="button" class="btn btn-whatsapp" id="emptyWhatsAppBtn">Enquire on WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. BRIDAL COLLECTION SHOWCASE -->
+    <section class="section bridal-section" id="bridal">
+      <div class="container bridal-grid">
+        <div class="bridal-media">
+          <img
+            src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=80"
+            alt="Traditional bridal jewellery and wedding accessories display"
+            loading="lazy"
+            onerror="handleImageError(this, 'Bridal Jewellery & Accessories')"
+          />
+          <span class="stock-image-caption">Representative stock image</span>
+        </div>
+
+        <div class="bridal-content">
+          <p class="eyebrow">Wedding Shopping</p>
+          <h2 class="section-title">The Bridal Collection</h2>
+          <p class="bridal-text">
+            Planning wedding shopping with family? Browse bridal jewellery, wedding accessories, and makeup products together in our catalogue.
+          </p>
+          <ul class="bridal-highlights">
+            <li>Bridal Churas &amp; Bangles</li>
+            <li>Necklace Sets (Imitation &amp; One-Gram Gold)</li>
+            <li>Maangtika &amp; Kamarband</li>
+            <li>Makeup Essentials from Selected Brands</li>
+          </ul>
+          <div class="bridal-actions">
+            <button type="button" class="btn btn-primary" data-explore-category="Bridal Accessories">
+              Browse Bridal Accessories
+            </button>
+            <button type="button" class="btn btn-whatsapp-outline" id="bridalWhatsAppBtn">
+              Enquire for Bridal Shopping
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOM PRODUCT INQUIRY BOX (SEPARATE FROM CART DRAFT ORDER) -->
+    <section class="section inquiry-section" id="custom-inquiry">
+      <div class="container">
+        <div class="inquiry-card">
+          <div class="inquiry-copy">
+            <p class="eyebrow">Quick Availability Check</p>
+            <h2 class="section-title">Looking for a Specific Shade or Product?</h2>
+            <p>
+              Ask about product availability, shades, or bridal items. This sends a direct inquiry separate from your cart draft order.
+            </p>
+          </div>
+
+          <form class="inquiry-form" id="customInquiryForm">
+            <label for="customInquiryInput" class="sr-only">Type your product inquiry</label>
+            <textarea
+              id="customInquiryInput"
+              rows="3"
+              placeholder="Example: Hello OM SAI SRINGAR, do you have Maybelline Fit Me Foundation in shade 128?"
+              required
+            ></textarea>
+            <p class="form-error" id="customInquiryError" role="alert" hidden></p>
+            <button type="submit" class="btn btn-whatsapp">
+              Send Custom Inquiry on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- G & H. ABOUT & OUR STORES (TWO LOCATIONS UNDER ONE UNIFIED BUSINESS) -->
+    <section class="section info-section" id="about">
+      <div class="container info-grid">
+        <!-- About Card -->
+        <article class="info-card">
+          <p class="eyebrow">About Us</p>
+          <h2 class="section-title">OM SAI SRINGAR</h2>
+          <p class="about-tagline">RETAILER &amp; WHOLESALER</p>
+          <p class="info-paragraph">
+            OM SAI SRINGAR is a retail and wholesale destination for cosmetics, makeup products, jewellery, bridal accessories and personal care essentials. We aim to make everyday beauty shopping and wedding shopping convenient for customers.
+          </p>
+        </article>
+
+        <!-- Our Stores Card (Both Physical Locations Listed Separately) -->
+        <article class="info-card location-card" id="location">
+          <p class="eyebrow">Visit Us</p>
+          <h2 class="section-title">Our Stores</h2>
+          <p class="stores-intro">
+            Both locations operate under OM SAI SRINGAR (Retailer &amp; Wholesaler).
+          </p>
+
+          <div class="stores-list">
+            <!-- Location 1 -->
+            <div class="store-location-item">
+              <div class="address-row">
+                <span class="location-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <p class="address-title">OM SAI SRINGAR</p>
+                  <p class="address-text">Danapur Bazar, Danapur, Bihar, India.</p>
+                </div>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Danapur+Bazar+Danapur+Bihar+India"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline store-directions-btn"
+              >
+                Get Directions on Google Maps
+              </a>
+            </div>
+
+            <!-- Location 2 -->
+            <div class="store-location-item">
+              <div class="address-row">
+                <span class="location-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <p class="address-title">OM SAI SRINGAR</p>
+                  <p class="address-text">Petia Bazar, Danapur Cantt, Patna, Bihar, India.</p>
+                </div>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Petia+Bazar+Danapur+Cantt+Patna+Bihar+India"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline store-directions-btn"
+              >
+                Get Directions on Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <button type="button" class="btn btn-whatsapp-outline" id="locationWhatsAppBtn">
+              Message OM SAI SRINGAR on WhatsApp
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Neutral Order Request Notice (No Online Payment Gateway, No Assumed Policies) -->
+      <div class="container">
+        <div class="policy-banner">
+          <div class="policy-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </div>
+          <div>
+            <h3>Draft Order &amp; Inquiry Process</h3>
+            <p class="policy-main-text">
+              Your order request will be reviewed by our shop. Product availability and final pricing will be confirmed through WhatsApp before your order is prepared.
+            </p>
+            <p class="policy-sub-text">
+              No online payment gateway is used on this website. Submitting a draft order sends a request on WhatsApp and does not automatically confirm an order.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       I. FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-wordmark">OM SAI SRINGAR</p>
+        <p class="footer-tagline">RETAILER &amp; WHOLESALER</p>
+        <div class="footer-stores-list">
+          <p class="footer-address">
+            <strong>OM SAI SRINGAR</strong><br />
+            Danapur Bazar, Danapur, Bihar, India.
+          </p>
+          <p class="footer-address">
+            <strong>OM SAI SRINGAR</strong><br />
+            Petia Bazar, Danapur Cantt, Patna, Bihar, India.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#catalogue" data-nav-category="Cosmetics & Makeup">Cosmetics &amp; Makeup</a></li>
+          <li><a href="#catalogue" data-nav-category="Jewellery">Jewellery</a></li>
+          <li><a href="#catalogue" data-nav-category="Bridal Accessories">Bridal Accessories</a></li>
+          <li><a href="#catalogue" data-nav-category="Personal Care">Personal Care</a></li>
+          <li><a href="#location">Our Stores</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4>Product Inquiries</h4>
+        <p>Check product availability or send your draft order request directly on WhatsApp.</p>
+        <button type="button" class="btn btn-whatsapp" id="footerWhatsAppBtn">
+          Contact on WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="copyrightYear"></span> OM SAI SRINGAR. All rights reserved.</p>
+        <p class="footer-disclaimer">Catalogue uses representative stock photography &amp; sample demonstration data.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       E. PRODUCT DETAIL MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden>
+    <div
+      class="product-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalProductName"
+    >
+      <div class="modal-topbar">
+        <span class="modal-category-crumb" id="modalProductCrumb">Category</span>
+        <button type="button" class="icon-btn modal-close-btn" id="closeProductModalBtn" aria-label="Close product details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body-grid">
+        <div class="modal-image-wrap">
+          <img id="modalProductImage" src="" alt="" />
+        </div>
+
+        <div class="modal-details-col">
+          <p class="modal-brand" id="modalProductBrand"></p>
+          <h2 class="modal-title" id="modalProductName"></h2>
+          <p class="modal-price" id="modalProductPrice"></p>
+          <p class="modal-description" id="modalProductDesc"></p>
+          <p class="modal-availability-note" id="modalAvailabilityNote">
+            Sample catalogue data. Product availability and final pricing will be confirmed by OM SAI SRINGAR on WhatsApp.
+          </p>
+
+          <div class="modal-qty-row">
+            <label for="modalQtyValue">Quantity</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn" id="modalQtyDecrease" aria-label="Decrease quantity">&minus;</button>
+              <span class="qty-value" id="modalQtyValue" aria-live="polite">1</span>
+              <button type="button" class="qty-btn" id="modalQtyIncrease" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <div class="modal-cta-stack">
+            <button type="button" class="btn btn-primary btn-full" id="modalAddToCartBtn">
+              Add to Cart
+            </button>
+            <button type="button" class="btn btn-whatsapp-outline btn-full" id="modalWhatsAppBtn">
+              Enquire About This Product on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       8 & 9. FULL-SCREEN MOBILE CART / TABLET-DESKTOP SIDE DRAWER
+       ========================================================= -->
+  <div class="cart-backdrop" id="cartBackdrop" hidden>
+    <aside
+      class="cart-panel"
+      id="cartPanel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cartPanelTitle"
+    >
+      <!-- STEP 1: CART REVIEW VIEW -->
+      <div class="cart-view" id="cartReviewView">
+        <div class="cart-header">
+          <div>
+            <h2 id="cartPanelTitle">Your Cart</h2>
+            <p class="cart-header-sub" id="cartItemCountLabel">0 items</p>
+          </div>
+          <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Close shopping cart">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div class="cart-scroll-area" id="cartItemsContainer"></div>
+
+        <!-- Sticky Bottom Bar (Thumb-Friendly on Mobile) -->
+        <div class="cart-footer" id="cartFooter">
+          <div class="cart-estimate-row">
+            <span>Order Estimate</span>
+            <strong id="cartTotalEstimate">Price on inquiry</strong>
+          </div>
+          <p class="cart-footer-note" id="cartFooterNote">
+            Final pricing and product availability will be confirmed by our shop on WhatsApp.
+          </p>
+          <button type="button" class="btn btn-primary btn-full" id="proceedToDraftBtn">
+            Proceed to Draft Order
+          </button>
+          <button type="button" class="btn btn-ghost btn-full" id="continueShoppingBtn">
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2: DRAFT ORDER FORM & LIVE WHATSAPP PREVIEW -->
+      <div class="cart-view" id="draftOrderView" hidden>
+        <div class="cart-header">
+          <button type="button" class="back-to-cart-btn" id="backToCartBtn">
+            &larr; Back to Cart
+          </button>
+          <button type="button" class="icon-btn" id="closeDraftBtn" aria-label="Close draft order">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div class="cart-scroll-area draft-scroll-area">
+          <div class="draft-heading-block">
+            <h2>Prepare Draft Order</h2>
+            <span class="draft-ref-pill" id="draftReferenceLabel">Ref: OSS-0000</span>
+          </div>
+
+          <div class="draft-policy-box">
+            <strong>Draft Order Request:</strong> No online payment is processed on this website. Availability and final pricing will be confirmed through WhatsApp.
+          </div>
+
+          <!-- Selected Items Recap -->
+          <div class="draft-items-recap">
+            <h3>Selected Items</h3>
+            <ul id="draftItemsList"></ul>
+            <p class="draft-recap-total" id="draftRecapTotal"></p>
+          </div>
+
+          <!-- Customer Details Form -->
+          <form id="draftOrderForm" class="draft-form" novalidate>
+            <div class="form-group">
+              <label for="customerName">Customer Name <span class="required-star">*</span></label>
+              <input
+                type="text"
+                id="customerName"
+                name="customerName"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+              />
+              <span class="form-error" id="customerNameError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customerMobile">Mobile Number <span class="required-star">*</span></label>
+              <input
+                type="tel"
+                id="customerMobile"
+                name="customerMobile"
+                placeholder="10-digit mobile number (or 91XXXXXXXXXX)"
+                autocomplete="tel"
+                inputmode="numeric"
+                required
+              />
+              <span class="form-error" id="customerMobileError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customerNote">Additional Note <span class="optional-tag">(Optional)</span></label>
+              <textarea
+                id="customerNote"
+                name="customerNote"
+                rows="2"
+                placeholder="e.g., Preferred shade or confirm product availability"
+              ></textarea>
+            </div>
+          </form>
+
+          <!-- Live Formatted WhatsApp Message Preview -->
+          <div class="draft-preview-box">
+            <div class="draft-preview-header">
+              <span>WhatsApp Order Message Preview</span>
+              <span class="preview-badge">Draft Only</span>
+            </div>
+            <pre class="draft-preview-text" id="draftMessagePreview"></pre>
+          </div>
+
+          <!-- Required Shop Confirmation Disclaimer -->
+          <p class="draft-confirmation-notice">
+            Your order request will be reviewed by our shop. Product availability and final pricing will be confirmed through WhatsApp before your order is prepared.
+          </p>
+
+          <!-- Post-Click Reminder (Shown ONLY when WhatsApp is configured and opened) -->
+          <div class="draft-sent-notice" id="draftSentNotice" hidden>
+            <strong>Draft Order Opened in WhatsApp:</strong> Please tap <em>Send</em> inside WhatsApp to deliver your request to OM SAI SRINGAR. Remember, this is a draft request—please wait for confirmation of availability and final pricing.
+          </div>
+
+          <!-- Configuration Reminder (Shown whenever WHATSAPP_NUMBER still holds the placeholder) -->
+          <div class="config-warning" id="whatsappConfigWarning" role="alert" hidden>
+            <strong>WhatsApp Number Not Configured:</strong> WhatsApp link was not opened because <code>WHATSAPP_NUMBER</code> in <code>js/products.js</code> is still set to the placeholder value. Replace it with the real business WhatsApp number in international format without spaces or <code>+</code> (e.g., <code>9198XXXXXXXX</code>).
+          </div>
+        </div>
+
+        <!-- Sticky Bottom Submit Bar -->
+        <div class="cart-footer">
+          <button type="submit" form="draftOrderForm" class="btn btn-whatsapp btn-full" id="sendWhatsAppOrderBtn">
+            Send Order on WhatsApp
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- =========================================================
+       TOAST CONFIRMATION / CONFIGURATION REMINDER
+       ========================================================= -->
+  <div class="toast" id="toastNotification" role="status" aria-live="polite" hidden></div>
+
+  <!-- Scripts: Catalogue Data First, Application Logic Second -->
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
